@@ -1,8 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import GranvilleLogo from "@/components/GranvilleLogo";
 import GranvilleMap from "@/components/GranvilleMap";
 import { ADVERTISE_FORM_URL, sampleLocations, samplePackages } from "@/lib/granville-data";
+import styles from "./photo-gallery.module.css";
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
 
@@ -47,6 +49,37 @@ export default function Home() {
             <div className="story-card"><span className="story-number">02</span><div className="venue-illustration"><span className="awning" /><span className="door" /><span className="window" /></div><h3>A neighborhood screen</h3><p>Placed inside an everyday Granville County venue.</p></div>
             <div className="story-connector"><span>connects with</span></div>
             <div className="story-card"><span className="story-number">03</span><div className="phone-illustration"><span className="phone-scan" /><span className="scan-line" /></div><h3>A local customer</h3><p>They scan, learn more, and take the next step.</p></div>
+          </div>
+        </section>
+
+        <section className={`section ${styles.section}`} aria-labelledby="photo-story-title">
+          <div className={`shell split-heading ${styles.heading}`}>
+            <div><p className="eyebrow"><span /> The network in action</p><h2 id="photo-story-title">Local attention, turned into <em>local action.</em></h2></div>
+            <p>From the first campaign idea to the moment someone scans—and from host installation to a countywide network—this is how Granville Digital comes to life.</p>
+          </div>
+          <div className={`shell ${styles.gallery}`}>
+            <figure className={`${styles.card} ${styles.feature}`}>
+              <Image src="/images/business-scenes/04-community-network.png" alt="Granville County business owners connected through a local digital advertising network" fill sizes="(max-width: 680px) 100vw, 58vw" />
+              <figcaption><span>The network</span><strong>A connected digital main street</strong></figcaption>
+            </figure>
+            <figure className={`${styles.card} ${styles.feature}`}>
+              <Image src="/images/business-scenes/01-local-advertiser.png" alt="A local business owner planning a digital advertising campaign" fill sizes="(max-width: 680px) 100vw, 42vw" />
+              <figcaption><span>Advertisers</span><strong>Plan the message local customers should notice</strong></figcaption>
+            </figure>
+            <div className={styles.row}>
+              <figure className={styles.card}>
+                <Image src="/images/business-scenes/02-host-venue.png" alt="A digital advertising screen inside a welcoming local business" fill sizes="(max-width: 680px) 100vw, 33vw" />
+                <figcaption><span>Host venues</span><strong>Useful local discovery while customers wait</strong></figcaption>
+              </figure>
+              <figure className={styles.card}>
+                <Image src="/images/business-scenes/03-qr-engagement.png" alt="A customer scanning a QR code from a digital advertisement" fill sizes="(max-width: 680px) 100vw, 33vw" />
+                <figcaption><span>Engagement</span><strong>One simple scan connects interest to action</strong></figcaption>
+              </figure>
+              <figure className={styles.card}>
+                <Image src="/images/business-scenes/05-installation-support.png" alt="A technician installing and supporting a local digital advertising screen" fill sizes="(max-width: 680px) 100vw, 33vw" />
+                <figcaption><span>Support</span><strong>Hands-on setup keeps hosting effortless</strong></figcaption>
+              </figure>
+            </div>
           </div>
         </section>
 
