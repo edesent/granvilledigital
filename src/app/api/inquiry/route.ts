@@ -7,9 +7,10 @@ export const dynamic = "force-dynamic";
 const SECRET = process.env.FORM_SECRET || process.env.RESEND_API_KEY || "";
 const MIN_FILL_MS = 1200;
 const MAX_AGE_MS = 1000 * 60 * 60 * 6;
-const TOWNS = ["Oxford", "Butner", "Creedmoor", "Stem", "Stovall", "Elsewhere in Granville County"];
+const TOWNS = ["Oxford", "Butner", "Creedmoor", "Stem", "Stovall", "Elsewhere in Granville County", "Outside Granville County"];
 const ADVERTISER_TOPICS = ["Promote an ongoing service", "Launch a new offer or event", "Build local awareness", "Not sure yet"];
 const HOST_TOPICS = ["Cafe or restaurant", "Barbershop, salon, or wellness", "Fitness center", "Waiting room or service lobby", "Independent retail", "Another customer-facing space"];
+const WEBSITE_TOPICS = ["A new business website", "Replace an outdated website", "A landing page or campaign site", "Website forms or automation", "Hosting and ongoing updates", "Not sure yet"];
 
 const sign = (timestamp: string) => createHmac("sha256", SECRET).update(timestamp).digest("hex");
 
@@ -74,19 +75,20 @@ export async function POST(request: Request) {
   const topic = clean(body.topic, 100);
   const message = clean(body.message, 2500);
 
-  if (kind !== "advertiser" && kind !== "host") return NextResponse.json({ error: "Choose how you would like to connect." }, { status: 400 });
+  if (kind !== "advertiser" && kind !== "host" && kind !== "website") return NextResponse.json({ error: "Choose how you would like to connect." }, { status: 400 });
   if (name.length < 2) return NextResponse.json({ error: "Please enter your name." }, { status: 400 });
   if (business.length < 2) return NextResponse.json({ error: "Please enter your business name." }, { status: 400 });
   if (!validEmail(email)) return NextResponse.json({ error: "Please enter a valid email address." }, { status: 400 });
   if (!TOWNS.includes(town)) return NextResponse.json({ error: "Please choose your Granville community." }, { status: 400 });
-  if (!(kind === "host" ? HOST_TOPICS : ADVERTISER_TOPICS).includes(topic)) return NextResponse.json({ error: "Please choose the option that fits best." }, { status: 400 });
+  const allowedTopics = kind === "host" ? HOST_TOPICS : kind === "website" ? WEBSITE_TOPICS : ADVERTISER_TOPICS;
+  if (!allowedTopics.includes(topic)) return NextResponse.json({ error: "Please choose the option that fits best." }, { status: 400 });
   if ([name, business, message].some(containsLink)) return fakeSuccess();
 
   const key = process.env.RESEND_API_KEY;
   const destination = process.env.GRANVILLE_FORM_TO || "heggiealeik@gmail.com";
   if (!key) return NextResponse.json({ error: "The demo form is not connected yet. Please try again shortly." }, { status: 503 });
 
-  const label = kind === "host" ? "Host-partner inquiry" : "Advertising inquiry";
+  const label = kind === "host" ? "Host-partner inquiry" : kind === "website" ? "Website-design inquiry" : "Advertising inquiry";
   const host = clean(request.headers.get("host"), 150) || "Granville Digital Network website";
   const text = [
     `${label} from the Granville Digital Network website`,
@@ -96,7 +98,7 @@ export async function POST(request: Request) {
     `Email: ${email}`,
     phone ? `Phone: ${phone}` : "Phone: Not provided",
     `Community: ${town}`,
-    `${kind === "host" ? "Venue type" : "Campaign goal"}: ${topic}`,
+    `${kind === "host" ? "Venue type" : kind === "website" ? "Website project" : "Campaign goal"}: ${topic}`,
     message ? "" : null,
     message || null,
     "",

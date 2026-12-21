@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-type InquiryKind = "advertiser" | "host";
+type InquiryKind = "advertiser" | "host" | "website";
 type Status = "idle" | "sending" | "sent" | "error";
 
 const advertiserTopics = [
@@ -21,7 +21,16 @@ const hostTopics = [
   "Another customer-facing space",
 ];
 
-const towns = ["Oxford", "Butner", "Creedmoor", "Stem", "Stovall", "Elsewhere in Granville County"];
+const websiteTopics = [
+  "A new business website",
+  "Replace an outdated website",
+  "A landing page or campaign site",
+  "Website forms or automation",
+  "Hosting and ongoing updates",
+  "Not sure yet",
+];
+
+const towns = ["Oxford", "Butner", "Creedmoor", "Stem", "Stovall", "Elsewhere in Granville County", "Outside Granville County"];
 
 export default function InquiryForm({ defaultKind }: { defaultKind: InquiryKind }) {
   const [kind, setKind] = useState<InquiryKind>(defaultKind);
@@ -43,7 +52,7 @@ export default function InquiryForm({ defaultKind }: { defaultKind: InquiryKind 
         <p className="eyebrow"><span /> Message received</p>
         <h2>Thank you for reaching out.</h2>
         <p>
-          Your {kind === "host" ? "host-partner" : "advertising"} inquiry is on its way to
+          Your {kind === "host" ? "host-partner" : kind === "website" ? "website-design" : "advertising"} inquiry is on its way to
           Granville Digital Network. You’ll hear back using the contact details you provided.
         </p>
         <button className="button button-outline" type="button" onClick={() => setStatus("idle")}>Send another inquiry</button>
@@ -51,7 +60,7 @@ export default function InquiryForm({ defaultKind }: { defaultKind: InquiryKind 
     );
   }
 
-  const topics = kind === "host" ? hostTopics : advertiserTopics;
+  const topics = kind === "host" ? hostTopics : kind === "website" ? websiteTopics : advertiserTopics;
 
   return (
     <form
@@ -86,6 +95,10 @@ export default function InquiryForm({ defaultKind }: { defaultKind: InquiryKind 
           <input type="radio" name="inquiryType" value="host" checked={kind === "host"} onChange={() => setKind("host")} />
           <span><strong>Host a screen</strong><small>Explore a display for my venue</small></span>
         </label>
+        <label className={kind === "website" ? "choice-active" : ""}>
+          <input type="radio" name="inquiryType" value="website" checked={kind === "website"} onChange={() => setKind("website")} />
+          <span><strong>Build a website</strong><small>Start or improve my business site</small></span>
+        </label>
       </fieldset>
 
       <div className="field-grid">
@@ -94,18 +107,18 @@ export default function InquiryForm({ defaultKind }: { defaultKind: InquiryKind 
         <label><span>Email address *</span><input name="email" type="email" autoComplete="email" required placeholder="you@example.com" /></label>
         <label><span>Phone number</span><input name="phone" type="tel" autoComplete="tel" placeholder="(919) 555-0123" /></label>
         <label><span>Granville community *</span><select name="town" required defaultValue=""><option value="" disabled>Choose a community</option>{towns.map((town) => <option key={town}>{town}</option>)}</select></label>
-        <label><span>{kind === "host" ? "Venue type" : "Campaign goal"} *</span><select key={kind} name="topic" required defaultValue=""><option value="" disabled>Choose one</option>{topics.map((topic) => <option key={topic}>{topic}</option>)}</select></label>
+        <label><span>{kind === "host" ? "Venue type" : kind === "website" ? "Website project" : "Campaign goal"} *</span><select key={kind} name="topic" required defaultValue=""><option value="" disabled>Choose one</option>{topics.map((topic) => <option key={topic}>{topic}</option>)}</select></label>
       </div>
 
       <label className="field-full">
-        <span>{kind === "host" ? "Tell us about your space" : "What should local customers notice?"}</span>
-        <textarea name="message" rows={5} placeholder={kind === "host" ? "Share a little about your space, customer traffic, and where a screen might fit." : "Tell us what you would like to promote and who you hope to reach."} />
+        <span>{kind === "host" ? "Tell us about your space" : kind === "website" ? "Tell us about the website you need" : "What should local customers notice?"}</span>
+        <textarea name="message" rows={5} placeholder={kind === "host" ? "Share a little about your space, customer traffic, and where a screen might fit." : kind === "website" ? "What does your business do, and what should the new website help customers do next?" : "Tell us what you would like to promote and who you hope to reach."} />
       </label>
 
       <input className="form-honeypot" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       {error && <p className="form-error" role="alert">{error}</p>}
       <button className="button button-bright form-submit" type="submit" disabled={status === "sending" || !token}>
-        {status === "sending" ? "Sending…" : kind === "host" ? "Send host inquiry →" : "Send advertising inquiry →"}
+        {status === "sending" ? "Sending…" : kind === "host" ? "Send host inquiry →" : kind === "website" ? "Send website inquiry →" : "Send advertising inquiry →"}
       </button>
       <p className="form-privacy">Your details go directly to Granville Digital Network and are not sold or shared.</p>
     </form>

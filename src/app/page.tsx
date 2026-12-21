@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
-import GranvilleLogo from "@/components/GranvilleLogo";
+import SiteFooter from "@/components/SiteFooter";
 import GranvilleMap from "@/components/GranvilleMap";
 import { ADVERTISE_FORM_URL, sampleLocations, samplePackages } from "@/lib/granville-data";
 import styles from "./photo-gallery.module.css";
@@ -129,10 +129,10 @@ export default function Home() {
         </section>
 
         <section className="cta-section" id="advertise">
-          <div className="cta-grid grid-lines" /><div className="shell cta-layout"><div><p className="eyebrow eyebrow-light"><span /> Your next customer is nearby</p><h2>Let Granville<br /><em>discover you.</em></h2></div><div className="cta-copy"><p>Tell us what you want local customers to notice. We’ll help shape a campaign around the communities and moments that matter to your business.</p><a href={ADVERTISE_FORM_URL} className="button button-white">Advertise with us <Arrow /></a><span className="placeholder-note">Working demo form · Eli can customize the questions and workflow as you grow.</span></div></div>
+          <div className="cta-grid grid-lines" /><div className="shell cta-layout"><div><p className="eyebrow eyebrow-light"><span /> Your next customer is nearby</p><h2>Let Granville<br /><em>discover you.</em></h2></div><div className="cta-copy"><p>Tell us what you want local customers to notice. We’ll help shape a campaign around the communities and moments that matter to your business.</p><a href={ADVERTISE_FORM_URL} className="button button-white">Advertise with us <Arrow /></a><span className="placeholder-note">A simple intake now, ready for custom questions and workflow as the network grows.</span></div></div>
         </section>
       </main>
-      <footer className="footer"><div className="shell footer-grid"><div><GranvilleLogo /><p>Local screens. Local stories.<br />A more connected Granville County.</p></div><div><p className="footer-label">Explore</p><a href="#how">How it works</a><a href="#locations">Locations</a><a href="#packages">Campaign paths</a></div><div><p className="footer-label">Partner</p><Link href="/host-partner">Host a screen</Link><a href={ADVERTISE_FORM_URL}>Advertise locally</a></div><div className="footer-local"><p className="footer-label">Rooted here</p><p>Oxford · Butner · Creedmoor<br />Stem · Stovall</p></div></div><div className="shell footer-bottom"><span>© {new Date().getFullYear()} Granville Digital Network</span><span>Proudly serving Granville County, North Carolina</span></div></footer>
+      <SiteFooter />
     </>
   );
 }

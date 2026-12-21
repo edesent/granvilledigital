@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
-import GranvilleLogo from "@/components/GranvilleLogo";
 import InquiryForm from "@/components/InquiryForm";
+import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   title: "Start a Conversation",
-  description: "Ask about local advertising or hosting a Granville Digital Network display.",
+  description: "Ask about local advertising, hosting a Granville Digital Network display, or starting a website project.",
 };
 
 export default async function ApplyPage({ searchParams }: { searchParams: Promise<{ type?: string }> }) {
   const params = await searchParams;
-  const defaultKind = params.type === "host" ? "host" : "advertiser";
+  const defaultKind = params.type === "host" ? "host" : params.type === "website" ? "website" : "advertiser";
 
   return <>
     <SiteNav dark />
@@ -22,7 +21,7 @@ export default async function ApplyPage({ searchParams }: { searchParams: Promis
           <div>
             <p className="eyebrow eyebrow-light"><span /> Start a conversation</p>
             <h1>One simple form.<br /><em>Built to grow.</em></h1>
-            <p className="hero-lede">Whether you want to advertise or host a neighborhood screen, share the basics here. The form can evolve with smarter qualification, file uploads, routing, and follow-up as the network grows.</p>
+            <p className="hero-lede">Whether you want to advertise, host a neighborhood screen, or start a website project, share the basics here. The form adapts to the service you choose.</p>
           </div>
           <div className="apply-photo"><Image src="/images/business-scenes/03-qr-engagement.png" alt="A customer scanning a local business promotion on a digital display" width={1672} height={941} priority /></div>
         </div>
@@ -33,7 +32,7 @@ export default async function ApplyPage({ searchParams }: { searchParams: Promis
           <aside className="apply-sidebar">
             <p className="eyebrow"><span /> A practical first version</p>
             <h2>Ready now.<br /><em>Better later.</em></h2>
-            <p>This working form sends each inquiry straight to Granville Digital Network. It starts simple on purpose—and Eli can add the next layer whenever the business needs it.</p>
+            <p>This working form sends each inquiry straight to Granville Digital Network. It starts simple on purpose and can grow with uploads, qualification, automation, and CRM routing.</p>
             <ul>
               <li><span>01</span> Questions tailored by inquiry type</li>
               <li><span>02</span> Direct email delivery with Reply-To</li>
@@ -45,6 +44,6 @@ export default async function ApplyPage({ searchParams }: { searchParams: Promis
         </div>
       </section>
     </main>
-    <footer className="footer"><div className="shell footer-grid"><div><GranvilleLogo /><p>Local screens. Local stories.<br />A more connected Granville County.</p></div><div><p className="footer-label">Explore</p><Link href="/">Advertiser home</Link><Link href="/#how">How it works</Link><Link href="/#locations">Locations</Link></div><div><p className="footer-label">Partner</p><Link href="/apply?type=host">Apply to host</Link><Link href="/apply?type=advertiser">Advertise locally</Link></div><div className="footer-local"><p className="footer-label">Rooted here</p><p>Oxford · Butner · Creedmoor<br />Stem · Stovall</p></div></div><div className="shell footer-bottom"><span>© {new Date().getFullYear()} Granville Digital Network</span><span>Proudly serving Granville County, North Carolina</span></div></footer>
+    <SiteFooter />
   </>;
 }

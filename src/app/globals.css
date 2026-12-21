@@ -20,4 +20,6 @@
 /* Official Granville Digital Network artwork supplied by the client. */
 .brand-lockup{display:inline-flex;align-items:center;gap:0}.brand-logo-image{display:block;width:250px;height:auto}.brand-lockup-compact .brand-logo-image{width:76px}.footer .brand-logo-image{width:275px}
 @media(max-width:680px){.brand-logo-image{width:205px}.footer .brand-logo-image{width:245px}}
+.inquiry-choice{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.inquiry-choice{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
