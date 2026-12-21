@@ -10,7 +10,7 @@ export default function SiteNav({ dark = false }: { dark?: boolean }) {
     <header className={`site-header ${dark ? "site-header-dark" : ""}`}>
       <div className="nav-shell">
         <Link href="/" className="nav-brand" aria-label="Granville Digital Network home">
-          <GranvilleLogo />
+          <GranvilleLogo surface={dark ? "dark" : "light"} />
         </Link>
         <button className="menu-button" onClick={() => setOpen((value) => !value)} aria-expanded={open} aria-controls="main-nav">
           <span /> <span /> <span />

@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const SITE_URL = "https://granvilledigital.preview.dfd.llc";
+const SITE_URL = "https://granvilledigital-cyan.vercel.app";
 const SITE_NAME = "Granville Digital Network";
 const SITE_DESCRIPTION = "QR-enabled neighborhood advertising that helps Granville County businesses get discovered in the places local customers already gather.";
 
