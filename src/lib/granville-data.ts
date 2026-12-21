@@ -1,4 +1,6 @@
-export const ADVERTISE_FORM_URL = "/apply?type=advertiser";
+// Set NEXT_PUBLIC_ADVERTISE_FORM_URL to the Jotform application URL when it is supplied.
+// The existing Granville intake remains the safe fallback so the CTA is never broken.
+export const ADVERTISE_FORM_URL = process.env.NEXT_PUBLIC_ADVERTISE_FORM_URL || "/apply?type=advertiser";
 
 export const HOST_FORM_URL = "/apply?type=host";
 
@@ -21,27 +23,41 @@ export const sampleLocations: SampleLocation[] = [
   { name: "Main Street Specialty Shop", category: "Retail", area: "Creedmoor", moment: "Intentional local shoppers" },
 ];
 
-export const samplePackages = [
-  {
-    name: "Neighborhood",
-    price: "$149",
-    cadence: "sample monthly price",
-    description: "Start showing up in the places closest to your customers.",
-    features: ["Up to 3 sample host locations", "One QR-enabled ad creative", "Monthly scan summary"],
+export const advertisingPricing = {
+  baseCampaign: {
+    name: "Standard Advertising Campaign",
+    price: 134,
+    cadence: "month",
+    description: "A complete 30-day local advertising campaign at one primary Granville Digital Network location.",
+    features: [
+      "30-day advertising campaign",
+      "One primary advertising location",
+      "15-second digital advertisement",
+      "Daily rotation during business hours",
+      "Professionally managed content scheduling",
+      "No long-term commitment",
+    ],
   },
-  {
-    name: "Countywide",
-    price: "$299",
-    cadence: "sample monthly price",
-    description: "Build recognition across multiple Granville County communities.",
-    features: ["Up to 8 sample host locations", "Two rotating ad creatives", "Creative setup support", "Monthly scan summary"],
-    featured: true,
+  additionalLocation: {
+    name: "Additional Advertising Location",
+    price: 50,
+    unit: "location",
+    description: "Expand your exposure to more GDN locations during the same campaign period.",
+    features: [
+      "5 to 10 scheduled advertising days",
+      "Subject to location availability",
+      "Add as many locations as your campaign needs",
+    ],
   },
-  {
-    name: "Spotlight",
-    price: "Custom",
-    cadence: "sample package",
-    description: "Plan a focused campaign around a launch, event, or seasonal offer.",
-    features: ["Custom location mix", "Campaign creative support", "Flexible campaign window", "QR engagement summary"],
+  websiteServices: {
+    name: "Professional Website Services",
+    price: 49,
+    cadence: "month",
+    description: "An optional website add-on for Granville Digital advertising customers.",
+    features: [
+      "Professional website design",
+      "Mobile-friendly website",
+      "Ongoing management under agreed service terms",
+    ],
   },
-] as const;
+} as const;

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import GranvilleLogo from "./GranvilleLogo";
+import { ADVERTISE_FORM_URL } from "@/lib/granville-data";
 
 export default function SiteFooter() {
   return (
@@ -13,13 +14,13 @@ export default function SiteFooter() {
           <p className="footer-label">Explore</p>
           <Link href="/#how">How it works</Link>
           <Link href="/#locations">Locations</Link>
-          <Link href="/website-design">Website design</Link>
+          <Link href="/#packages">Campaign pricing</Link>
         </div>
         <div>
           <p className="footer-label">Work with us</p>
           <Link href="/host-partner">Host a screen</Link>
-          <Link href="/apply?type=advertiser">Advertise locally</Link>
-          <Link href="/apply?type=website">Start a website</Link>
+          <a href={ADVERTISE_FORM_URL}>Advertise locally</a>
+          <Link href="/website-design">Website add-on</Link>
         </div>
         <div className="footer-local">
           <p className="footer-label">Rooted here</p>

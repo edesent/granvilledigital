@@ -5,8 +5,8 @@ import SiteFooter from "@/components/SiteFooter";
 import styles from "./website-design.module.css";
 
 export const metadata: Metadata = {
-  title: "Website Design for Granville County Businesses",
-  description: "Custom, mobile-first websites with forms, hosting, domain setup, local search foundations, ongoing support, and easy updates through ChatGPT or Claude.",
+  title: "Professional Website Add-On | Granville Digital Network",
+  description: "Add a professionally designed, mobile-friendly, managed website to your Granville Digital advertising campaign for $49 per month.",
 };
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
@@ -38,11 +38,11 @@ export default function WebsiteDesignPage() {
           <div className={styles.heroGlow} />
           <div className={`shell ${styles.heroLayout}`}>
             <div className={styles.heroCopy}>
-              <p className="eyebrow eyebrow-light"><span /> Websites by Granville Digital</p>
-              <h1>A website built for your business.<br /><em>Easy to change forever.</em></h1>
-              <p className="hero-lede">Custom, mobile-first websites for Granville County businesses and organizations—from the first design to the domain, forms, hosting, and every update after launch.</p>
+              <p className="eyebrow eyebrow-light"><span /> Optional campaign add-on · $49/month</p>
+              <h1>Turn local attention into a digital <em>front door.</em></h1>
+              <p className="hero-lede">Add a professional, mobile-friendly website to your Granville Digital advertising campaign, with ongoing management available under your agreed service terms.</p>
               <div className={styles.heroActions}>
-                <Link href="/apply?type=website" className="button button-bright">Request a website concept <Arrow /></Link>
+                <Link href="/#packages" className="button button-bright">Add it to your campaign <Arrow /></Link>
                 <a href="#included" className="text-link text-link-light">See what is included <Arrow /></a>
               </div>
               <p className={styles.ownershipLine}><span>✓</span> You own the website, its content, and your domain.</p>
@@ -72,14 +72,14 @@ export default function WebsiteDesignPage() {
 
         <section className={styles.promiseStrip} aria-label="Website service highlights">
           <div className="shell">
-            <span>Custom design</span><i /><span>Forms included</span><i /><span>Domain setup</span><i /><span>Ongoing support</span><i /><span>Edit by chatting</span>
+            <span>Optional add-on</span><i /><span>Professional design</span><i /><span>Mobile-friendly</span><i /><span>Ongoing management</span><i /><span>$49 per month</span>
           </div>
         </section>
 
         <section className="section" id="included">
           <div className={`shell split-heading ${styles.sectionHeading}`}>
-            <div><p className="eyebrow"><span /> More than a homepage</p><h2>Everything your website needs to <em>work.</em></h2></div>
-            <p>A polished design matters. What happens after someone lands on it matters more. Every build is planned around the action you want a visitor to take.</p>
+            <div><p className="eyebrow"><span /> Your campaign's next step</p><h2>Give every scan somewhere useful to <em>land.</em></h2></div>
+            <p>Website services support the advertising campaign—they do not replace it. The build is planned around the action you want local customers to take after seeing your ad.</p>
           </div>
           <div className={`shell ${styles.serviceGrid}`}>
             {services.map(([number, title, copy]) => (
@@ -130,8 +130,8 @@ export default function WebsiteDesignPage() {
         <section className={`cta-section ${styles.cta}`}>
           <div className="cta-grid grid-lines" />
           <div className="shell cta-layout">
-            <div><p className="eyebrow eyebrow-light"><span /> Start with your real business</p><h2>Let us show you what your website <em>could be.</em></h2></div>
-            <div className="cta-copy"><p>Share a few details about your business and the site you need. We will start the conversation with a concept built around you.</p><Link href="/apply?type=website" className="button button-white">Start a website project <Arrow /></Link></div>
+            <div><p className="eyebrow eyebrow-light"><span /> Add it when it serves the campaign</p><h2>One ad. One scan. One clear <em>next step.</em></h2></div>
+            <div className="cta-copy"><p>Choose the website add-on in the campaign calculator and see the updated monthly total before you apply.</p><Link href="/#packages" className="button button-white">Build your campaign <Arrow /></Link></div>
           </div>
         </section>
       </main>

@@ -3,7 +3,8 @@ import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import SiteFooter from "@/components/SiteFooter";
 import GranvilleMap from "@/components/GranvilleMap";
-import { ADVERTISE_FORM_URL, sampleLocations, samplePackages } from "@/lib/granville-data";
+import PricingCalculator from "@/components/PricingCalculator";
+import { ADVERTISE_FORM_URL, sampleLocations } from "@/lib/granville-data";
 import styles from "./photo-gallery.module.css";
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
@@ -120,13 +121,7 @@ export default function Home() {
           <div className="shell disclaimer-line"><p>These venue names and placements are illustrative for this website demo. They are not confirmed host partners.</p><Link href="/host-partner">Own a local business? Explore hosting <Arrow /></Link></div>
         </section>
 
-        <section className="section packages-section" id="packages">
-          <div className="shell narrow centered"><p className="eyebrow"><span /> Sample campaign paths</p><h2>Start on one street.<br /><em>Grow across Granville.</em></h2><p className="section-lede">Illustrative packages show how the offer could be organized. Final pricing and placement details will be tailored before launch.</p></div>
-          <div className="shell package-grid">
-            {samplePackages.map((pkg) => <article className={`package-card ${"featured" in pkg && pkg.featured ? "package-featured" : ""}`} key={pkg.name}>{"featured" in pkg && pkg.featured && <span className="popular-label">Best countywide value</span>}<p className="package-name">{pkg.name}</p><div className="package-price">{pkg.price}</div><p className="package-cadence">{pkg.cadence}</p><p className="package-description">{pkg.description}</p><ul>{pkg.features.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul><a href={ADVERTISE_FORM_URL} className={`button ${"featured" in pkg && pkg.featured ? "button-bright" : "button-outline"}`}>Choose {pkg.name.toLowerCase()} <Arrow /></a></article>)}
-          </div>
-          <p className="sample-pricing-note">Demo note: all prices, location counts, and package features above are samples—not a final offer.</p>
-        </section>
+        <PricingCalculator />
 
         <section className="cta-section" id="advertise">
           <div className="cta-grid grid-lines" /><div className="shell cta-layout"><div><p className="eyebrow eyebrow-light"><span /> Your next customer is nearby</p><h2>Let Granville<br /><em>discover you.</em></h2></div><div className="cta-copy"><p>Tell us what you want local customers to notice. We’ll help shape a campaign around the communities and moments that matter to your business.</p><a href={ADVERTISE_FORM_URL} className="button button-white">Advertise with us <Arrow /></a><span className="placeholder-note">A simple intake now, ready for custom questions and workflow as the network grows.</span></div></div>

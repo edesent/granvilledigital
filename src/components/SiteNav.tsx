@@ -20,7 +20,6 @@ export default function SiteNav({ dark = false }: { dark?: boolean }) {
           <Link href="/#how" onClick={() => setOpen(false)}>How it works</Link>
           <Link href="/#locations" onClick={() => setOpen(false)}>Locations</Link>
           <Link href="/#packages" onClick={() => setOpen(false)}>Packages</Link>
-          <Link href="/website-design" onClick={() => setOpen(false)}>Websites</Link>
           <Link href="/host-partner" onClick={() => setOpen(false)}>Host a screen</Link>
           <Link href="/#advertise" className="button button-small" onClick={() => setOpen(false)}>Advertise locally</Link>
         </nav>
