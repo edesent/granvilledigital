@@ -85,7 +85,7 @@ export async function POST(request: Request) {
   if ([name, business, message].some(containsLink)) return fakeSuccess();
 
   const key = process.env.RESEND_API_KEY;
-  const destination = process.env.GRANVILLE_FORM_TO || "heggiealeik@gmail.com";
+  const destination = process.env.GRANVILLE_FORM_TO || "granvilledigitalnet@gmail.com";
   if (!key) return NextResponse.json({ error: "The demo form is not connected yet. Please try again shortly." }, { status: 503 });
 
   const label = kind === "host" ? "Host-partner inquiry" : kind === "website" ? "Website-design inquiry" : "Advertising inquiry";
