@@ -1,46 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Playfair_Display, Lato } from "next/font/google";
-import { SITE } from "@/config/site";
 import "./globals.css";
 
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const lato = Lato({
-  variable: "--font-lato",
-  subsets: ["latin"],
-  weight: ["300", "400", "700"],
-  display: "swap",
-});
-
-const SITE_URL = SITE.url;
-const SITE_NAME = SITE.name;
-const SITE_TAGLINE = SITE.tagline;
-const SITE_DESCRIPTION = SITE.description;
+const SITE_URL = "https://granvilledigital.preview.dfd.llc";
+const SITE_NAME = "Granville Digital Network";
+const SITE_DESCRIPTION = "QR-enabled neighborhood advertising that helps Granville County businesses get discovered in the places local customers already gather.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — ${SITE_TAGLINE}`,
+    default: `${SITE_NAME} — Local screens. Local discovery.`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "Independent Baptist church",
-    "KJV Baptist church",
-    "King James Bible church",
-    "Bible-believing church near me",
-    "Independent Fundamental Baptist",
-    "old-fashioned Baptist church",
-    "Sunday worship",
-    "Wednesday Bible study",
-    "expository preaching",
-    "Baptist church family",
-  ],
+  keywords: ["Granville County advertising", "local digital advertising", "QR code advertising", "Oxford NC business advertising", "digital signage network"],
   authors: [{ name: SITE_NAME }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -48,26 +21,17 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: `${SITE_NAME} — ${SITE_TAGLINE}`,
+    title: `${SITE_NAME} — Local screens. Local discovery.`,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     type: "website",
     locale: "en_US",
     siteName: SITE_NAME,
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: `${SITE_NAME} — exterior of our church building`,
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_NAME} — ${SITE_TAGLINE}`,
+    title: `${SITE_NAME} — Local screens. Local discovery.`,
     description: SITE_DESCRIPTION,
-    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,
@@ -80,14 +44,6 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-  icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-    ],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
-    shortcut: "/favicon.ico",
-  },
   manifest: "/site.webmanifest",
   appleWebApp: {
     capable: true,
@@ -99,7 +55,7 @@ export const metadata: Metadata = {
     email: true,
     address: true,
   },
-  category: "religion",
+  category: "business",
 };
 
 export const viewport: Viewport = {
@@ -107,8 +63,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: SITE.backgroundColor },
-    { media: "(prefers-color-scheme: dark)", color: SITE.themeColorDark },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0d173b" },
   ],
   colorScheme: "light",
 };
@@ -119,11 +75,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${playfair.variable} ${lato.variable} antialiased`}
-    >
-      <body className="min-h-screen flex flex-col">
+    <html lang="en">
+      <body>
         {children}
         {/* Demo tracking (CRM → Demo Tracking). Remove at go-live. */}
         <script async src="https://www.elijahdesent.com/demo.js" />

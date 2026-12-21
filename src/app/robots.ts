@@ -1,7 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE } from "@/config/site";
-
-const SITE_URL = SITE.url;
+const SITE_URL = "https://granvilledigital.preview.dfd.llc";
 
 export default function robots(): MetadataRoute.Robots {
   return {
