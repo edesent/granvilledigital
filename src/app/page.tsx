@@ -64,7 +64,7 @@ export default function Home() {
               <figcaption><span>The network</span><strong>A connected digital main street</strong></figcaption>
             </figure>
             <figure className={`${styles.card} ${styles.feature}`}>
-              <Image src="/images/business-scenes/01-local-advertiser.png" alt="A local business owner planning a digital advertising campaign" fill sizes="(max-width: 680px) 100vw, 42vw" />
+              <Image src="/images/business-scenes/dd12a3aa-ab93-493f-b9d5-81f1ab269839.png" alt="A coffee shop customer viewing a Granville Digital Network advertisement on a wall-mounted screen" fill sizes="(max-width: 680px) 100vw, 42vw" />
               <figcaption><span>Advertisers</span><strong>Plan the message local customers should notice</strong></figcaption>
             </figure>
             <div className={styles.row}>
