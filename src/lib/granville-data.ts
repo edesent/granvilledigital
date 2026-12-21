@@ -1,8 +1,6 @@
-export const ADVERTISE_FORM_URL =
-  "https://form.jotform.com/advertise-with-us-placeholder"; // TODO: replace with Aleik's real advertiser Jotform URL.
+export const ADVERTISE_FORM_URL = "/apply?type=advertiser";
 
-export const HOST_FORM_URL =
-  "https://form.jotform.com/host-partner-placeholder"; // TODO: replace with Aleik's real host-partner Jotform URL.
+export const HOST_FORM_URL = "/apply?type=host";
 
 export type SampleLocation = {
   name: string;
