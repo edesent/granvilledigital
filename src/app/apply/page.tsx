@@ -7,6 +7,8 @@ import SiteFooter from "@/components/SiteFooter";
 export const metadata: Metadata = {
   title: "Start a Conversation",
   description: "Ask about local advertising, hosting a Granville Digital Network display, or starting a website project.",
+  alternates: { canonical: "/apply" },
+  robots: { index: false, follow: true },
 };
 
 export default async function ApplyPage({ searchParams }: { searchParams: Promise<{ type?: string }> }) {

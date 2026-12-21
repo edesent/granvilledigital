@@ -74,10 +74,21 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "AdvertisingAgency",
+    name: SITE_NAME,
+    url: SITE_URL,
+    description: SITE_DESCRIPTION,
+    areaServed: ["Oxford", "Creedmoor", "Butner", "Stem", "Stovall"].map((name) => ({ "@type": "City", name: `${name}, North Carolina` })),
+    serviceType: ["Local digital advertising", "Digital signage advertising", "QR-enabled advertising campaigns"],
+  };
+
   return (
     <html lang="en">
       <body>
         {children}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
         {/* Demo tracking (CRM → Demo Tracking). Remove at go-live. */}
         <script async src="https://www.elijahdesent.com/demo.js" />
       </body>

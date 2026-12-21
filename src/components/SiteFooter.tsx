@@ -1,6 +1,7 @@
 import Link from "next/link";
 import GranvilleLogo from "./GranvilleLogo";
 import { ADVERTISE_FORM_URL } from "@/lib/granville-data";
+import { localServiceAreas } from "@/lib/local-service-areas";
 
 export default function SiteFooter() {
   return (
@@ -13,7 +14,7 @@ export default function SiteFooter() {
         <div>
           <p className="footer-label">Explore</p>
           <Link href="/#how">How it works</Link>
-          <Link href="/#locations">Locations</Link>
+          <Link href="/local-advertising">Service areas</Link>
           <Link href="/#packages">Campaign pricing</Link>
         </div>
         <div>
@@ -24,7 +25,7 @@ export default function SiteFooter() {
         </div>
         <div className="footer-local">
           <p className="footer-label">Rooted here</p>
-          <p>Oxford · Butner · Creedmoor<br />Stem · Stovall</p>
+          {localServiceAreas.map((area) => <Link href={`/local-advertising/${area.slug}`} key={area.slug}>{area.name}, NC</Link>)}
         </div>
       </div>
       <div className="shell footer-bottom">

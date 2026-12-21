@@ -3,7 +3,7 @@ import SiteNav from "@/components/SiteNav";
 import SiteFooter from "@/components/SiteFooter";
 import { HOST_FORM_URL } from "@/lib/granville-data";
 
-export const metadata = { title: "Become a Host Partner", description: "Explore hosting a Granville Digital Network display at your Granville County business." };
+export const metadata = { title: "Become a Host Partner", description: "Explore hosting a Granville Digital Network display at your Granville County business.", alternates: { canonical: "/host-partner" }, openGraph: { url: "/host-partner" } };
 
 export default function HostPartnerPage() {
   return <>

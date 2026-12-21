@@ -5,8 +5,10 @@ import SiteFooter from "@/components/SiteFooter";
 import styles from "./website-design.module.css";
 
 export const metadata: Metadata = {
-  title: "Professional Website Add-On | Granville Digital Network",
+  title: "Professional Website Add-On",
   description: "Add a professionally designed, mobile-friendly, managed website to your Granville Digital advertising campaign for $49 per month.",
+  alternates: { canonical: "/website-design" },
+  openGraph: { url: "/website-design" },
 };
 
 const Arrow = () => <span aria-hidden="true">↗</span>;

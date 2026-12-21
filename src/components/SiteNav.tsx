@@ -18,7 +18,7 @@ export default function SiteNav({ dark = false }: { dark?: boolean }) {
         </button>
         <nav id="main-nav" className={`nav-links ${open ? "nav-links-open" : ""}`}>
           <Link href="/#how" onClick={() => setOpen(false)}>How it works</Link>
-          <Link href="/#locations" onClick={() => setOpen(false)}>Locations</Link>
+          <Link href="/local-advertising" onClick={() => setOpen(false)}>Service areas</Link>
           <Link href="/#packages" onClick={() => setOpen(false)}>Packages</Link>
           <Link href="/host-partner" onClick={() => setOpen(false)}>Host a screen</Link>
           <Link href="/#advertise" className="button button-small" onClick={() => setOpen(false)}>Advertise locally</Link>

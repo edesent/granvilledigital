@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-const SITE_URL = "https://granvilledigital.preview.dfd.llc";
+const SITE_URL = "https://granvilledigital-cyan.vercel.app";
 
 export default function robots(): MetadataRoute.Robots {
   return {

@@ -5,6 +5,7 @@ import SiteFooter from "@/components/SiteFooter";
 import GranvilleMap from "@/components/GranvilleMap";
 import PricingCalculator from "@/components/PricingCalculator";
 import { ADVERTISE_FORM_URL, sampleLocations } from "@/lib/granville-data";
+import { getLocalServicePath, localServiceAreas } from "@/lib/local-service-areas";
 import styles from "./photo-gallery.module.css";
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
@@ -34,7 +35,7 @@ export default function Home() {
             <GranvilleMap />
           </div>
           <div className="town-ribbon" aria-label="Service area">
-            <span>Oxford</span><i /> <span>Butner</span><i /> <span>Creedmoor</span><i /> <span>Stem</span><i /> <span>Stovall</span>
+            {localServiceAreas.map((area, index) => <span key={area.slug}><Link href={`/local-advertising/${area.slug}`}>{area.name}</Link>{index < localServiceAreas.length - 1 && <i />}</span>)}
           </div>
         </section>
 
@@ -116,7 +117,7 @@ export default function Home() {
         <section className="section locations-section" id="locations">
           <div className="shell section-topline"><div><p className="eyebrow eyebrow-light"><span /> The future network</p><h2>Meet customers in the places they <em>already know.</em></h2></div><div className="sample-flag">Demo directory · sample venues</div></div>
           <div className="shell location-grid">
-            {sampleLocations.map((location, index) => <article className="location-card" key={location.name}><div className="location-top"><span className="location-index">{String(index + 1).padStart(2, "0")}</span><span className="location-category">{location.category}</span></div><div><p className="location-area">{location.area}, NC</p><h3>{location.name}</h3><p>{location.moment}</p></div><span className="location-pin" aria-hidden="true">⌖</span></article>)}
+            {sampleLocations.map((location, index) => <Link href={getLocalServicePath(location.area)} className="location-card" key={location.name}><div className="location-top"><span className="location-index">{String(index + 1).padStart(2, "0")}</span><span className="location-category">{location.category}</span></div><div><p className="location-area">{location.area}, NC</p><h3>{location.name}</h3><p>{location.moment}</p></div><span className="location-pin" aria-hidden="true">⌖</span></Link>)}
           </div>
           <div className="shell disclaimer-line"><p>These venue names and placements are illustrative for this website demo. They are not confirmed host partners.</p><Link href="/host-partner">Own a local business? Explore hosting <Arrow /></Link></div>
         </section>
