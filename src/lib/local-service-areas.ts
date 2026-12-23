@@ -70,7 +70,7 @@ export const localServiceAreas: readonly LocalServiceArea[] = [
     imageAlt: "A Granville Digital Network screen inside a local customer-facing business",
     faqs: [
       { question: "How often will my ad appear in Butner?", answer: "The standard campaign includes daily advertisement rotation during the participating location's business hours for the 30-day campaign period." },
-      { question: "Who manages the screen schedule?", answer: "Granville Digital Network professionally manages content scheduling and placement. The advertiser provides the campaign goal and destination, and the network handles the rotation." },
+      { question: "Who manages the screen schedule?", answer: "Granville Digital Network professionally manages content scheduling and placement. The advertiser provides the campaign goal and message, and the network handles the rotation." },
       { question: "Can a Butner business also host a screen?", answer: "Yes. Customer-facing businesses can submit a separate host-partner inquiry so Granville Digital Network can evaluate the space, visibility, and fit." },
     ],
   },
