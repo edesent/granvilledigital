@@ -22,7 +22,7 @@ export default function Home() {
             <div className="hero-copy">
               <p className="eyebrow eyebrow-light"><span /> Built for Granville County</p>
               <h1>Be seen where <em>Granville</em> already gathers.</h1>
-              <p className="hero-lede">Granville Digital Network turns everyday local stops into discovery points—placing QR-enabled ads inside neighborhood businesses across Oxford and beyond.</p>
+              <p className="hero-lede">Granville Digital Network helps businesses, organizations and events get seen through digital advertising screens inside neighborhood businesses across Granville County.</p>
               <div className="hero-actions">
                 <a href="#packages" className="button button-bright">Explore advertising <Arrow /></a>
                 <Link href="/host-partner" className="text-link text-link-light">Become a host partner <Arrow /></Link>
