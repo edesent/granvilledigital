@@ -111,7 +111,7 @@ export const localServiceAreas: readonly LocalServiceArea[] = [
     faqs: [
       { question: "Can a Stovall campaign appear elsewhere in Granville County?", answer: "Yes. The standard campaign starts with one primary advertising location, and additional available locations can be added for $50 each." },
       { question: "Is there a long-term advertising contract?", answer: "No. The standard package is a 30-day campaign with no long-term commitment." },
-      { question: "How do customers respond to the ad?", answer: "Each campaign can include a dedicated QR code that sends customers to the most useful next step, such as a website, offer, registration page, menu, or inquiry form." },
+      { question: "How do customers respond to the ad?", answer: "Customers can call, visit, attend an event or follow the contact details in your ad. QR codes are optional." },
     ],
   },
 ] as const;
