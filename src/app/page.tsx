@@ -95,7 +95,7 @@ export default function Home() {
               ["01", "Choose your reach", "Select a mix of neighborhood screens near the communities you want to reach."],
               ["02", "Share your offer", "Turn your message, event, or promotion into an easy-to-read digital ad."],
               ["03", "Add a clear next step", "Choose what fits your message: a phone number, website, event details, social handle or optional QR code. No QR code is required."],
-              ["04", "Learn from scans", "See how your QR engagement changes over the life of the campaign."],
+              ["04", "Build local visibility", "Keep your message in front of local customers throughout your campaign."],
             ].map(([number, title, copy]) => <article className="process-card" key={number}><span>{number}</span><h3>{title}</h3><p>{copy}</p></article>)}
           </div>
         </section>
