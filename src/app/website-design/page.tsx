@@ -132,7 +132,7 @@ export default function WebsiteDesignPage() {
         <section className={`cta-section ${styles.cta}`}>
           <div className="cta-grid grid-lines" />
           <div className="shell cta-layout">
-            <div><p className="eyebrow eyebrow-light"><span /> Add it when it serves the campaign</p><h2>One ad. One scan. One clear <em>next step.</em></h2></div>
+            <div><p className="eyebrow eyebrow-light"><span /> Add it when it serves the campaign</p><h2>One ad. Your message. A clear <em>next step.</em></h2></div>
             <div className="cta-copy"><p>Choose the website add-on in the campaign calculator and see the updated monthly total before you apply.</p><Link href="/#packages" className="button button-white">Build your campaign <Arrow /></Link></div>
           </div>
         </section>
