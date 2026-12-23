@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/local-advertising" },
   openGraph: {
     title: "Local Digital Advertising in Granville County, NC",
-    description: "Local screens, managed campaigns, and QR-enabled calls to action for Granville County businesses.",
+    description: "Local screens, managed campaigns, and flexible advertising messages for Granville County businesses.",
     url: "/local-advertising",
   },
 };
