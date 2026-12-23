@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const area = getLocalServiceArea(city);
   if (!area) return {};
   const title = `Local Digital Advertising in ${area.name}, NC`;
-  const description = `Reach ${area.name} customers with a managed 30-day Granville Digital Network campaign, local screen placement, and a QR-enabled call to action.`;
+  const description = `Reach ${area.name} customers with a managed 30-day Granville Digital Network campaign, local screen placement, and a message tailored to your advertising goals.`;
   return {
     title,
     description,
