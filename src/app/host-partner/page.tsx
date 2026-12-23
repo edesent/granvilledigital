@@ -13,7 +13,7 @@ export default function HostPartnerPage() {
 
       <section className="host-intro section"><div className="shell narrow centered"><p className="eyebrow"><span /> A better waiting-room moment</p><h2>Useful for your guests.<br /><em>Effortless for your team.</em></h2><p className="section-lede">A polished display adds fresh local content to your space while Granville Digital Network handles the advertising experience.</p></div><div className="shell host-benefit-grid">{[
         ["No host fee", "The proposed host model includes the display and placement at no cost to participating venues."],
-        ["Fresh local discovery", "Give customers another reason to look up, scan, and learn about nearby businesses."],
+        ["Fresh local discovery", "Give customers another reason to look up and learn about nearby businesses."],
         ["Simple placement", "A compact, modern setup designed to fit naturally into customer-facing spaces."],
         ["Community-minded", "Help independent Granville County businesses become more visible to local customers."],
       ].map(([title,copy],i)=><article key={title}><span>{String(i+1).padStart(2,"0")}</span><h3>{title}</h3><p>{copy}</p></article>)}</div></section>
