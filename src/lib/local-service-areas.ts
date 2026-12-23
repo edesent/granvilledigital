@@ -105,7 +105,7 @@ export const localServiceAreas: readonly LocalServiceArea[] = [
       "The campaign begins with a simple idea: show a useful message where Granville County customers already spend time. A Stovall advertiser can start at one primary location and add available screens to extend the campaign into other communities without losing its local focus.",
     bestFor: ["Independent businesses", "Agricultural and rural services", "Community organizations", "Home-service providers", "Local events", "Retail and food businesses"],
     customerMoments: ["Everyday errands", "Customer waiting time", "Community gatherings", "Trips into nearby business centers"],
-    goals: ["Reach beyond existing customers", "Promote a countywide service", "Make a local event easier to find", "Turn recognition into a scan or inquiry"],
+    goals: ["Reach beyond existing customers", "Promote a countywide service", "Make a local event easier to find", "Turn recognition into calls, visits or inquiries"],
     image: "/images/business-scenes/04-community-network.png",
     imageAlt: "Granville County businesses connected through a local digital advertising network",
     faqs: [
