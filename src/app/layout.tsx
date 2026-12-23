@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: ["Granville County advertising", "local digital advertising", "QR code advertising", "Oxford NC business advertising", "digital signage network"],
+  keywords: ["Granville County advertising", "local digital advertising", "local business and event advertising", "Oxford NC business advertising", "digital signage network"],
   authors: [{ name: SITE_NAME }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
