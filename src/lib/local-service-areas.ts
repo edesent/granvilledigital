@@ -82,7 +82,7 @@ export const localServiceAreas: readonly LocalServiceArea[] = [
     introduction:
       "Stem businesses often grow through reputation, repeat customers, and referrals. Local digital advertising adds another layer to that trust by helping a nearby customer see the right message at the right time and act on it immediately.",
     localValue:
-      "A focused Stem campaign can introduce a service, reinforce a familiar business name, or promote a timely offer without requiring a large media buy. The included QR code connects the screen to a destination where interested customers can call, book, register, or request information.",
+      "A focused Stem campaign can introduce a service, reinforce a familiar business name, or promote a timely offer without requiring a large media buy. Your ad can display a phone number, website, event details or optional QR code.",
     bestFor: ["Home and property services", "Automotive businesses", "Local retail", "Family and community events", "Trades and contractors", "New and growing businesses"],
     customerMoments: ["Service appointments", "Neighborhood errands", "Community activities", "Repeat weekly visits"],
     goals: ["Support referrals with stronger visibility", "Explain a specialized local service", "Promote an event or seasonal need", "Give customers a direct way to respond"],
