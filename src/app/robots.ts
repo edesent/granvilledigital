@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-const SITE_URL = "https://granvilledigital-cyan.vercel.app";
+import { absoluteUrl, SITE_URL } from "@/lib/site-metadata";
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -10,7 +10,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/admin/"],
       },
     ],
-    sitemap: `${SITE_URL}/sitemap.xml`,
+    sitemap: absoluteUrl("/sitemap.xml"),
     host: SITE_URL,
   };
 }

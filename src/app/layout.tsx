@@ -1,9 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-
-const SITE_URL = "https://granvilledigital-cyan.vercel.app";
-const SITE_NAME = "Granville Digital Network";
-const SITE_DESCRIPTION = "QR-enabled neighborhood advertising that helps Granville County businesses get discovered in the places local customers already gather.";
+import { SERVICE_AREAS, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site-metadata";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -77,10 +74,14 @@ export default function RootLayout({
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "AdvertisingAgency",
+    "@id": `${SITE_URL}/#organization`,
     name: SITE_NAME,
     url: SITE_URL,
     description: SITE_DESCRIPTION,
-    areaServed: ["Oxford", "Creedmoor", "Butner", "Stem", "Stovall"].map((name) => ({ "@type": "City", name: `${name}, North Carolina` })),
+    areaServed: [
+      { "@type": "AdministrativeArea", name: "Granville County, North Carolina" },
+      ...SERVICE_AREAS.map((name) => ({ "@type": "City", name: `${name}, North Carolina` })),
+    ],
     serviceType: ["Local digital advertising", "Digital signage advertising", "QR-enabled advertising campaigns"],
   };
 
@@ -89,8 +90,6 @@ export default function RootLayout({
       <body>
         {children}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
-        {/* Demo tracking (CRM → Demo Tracking). Remove at go-live. */}
-        <script async src="https://www.elijahdesent.com/demo.js" />
       </body>
     </html>
   );

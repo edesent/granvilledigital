@@ -6,6 +6,7 @@ import SiteNav from "@/components/SiteNav";
 import SiteFooter from "@/components/SiteFooter";
 import { ADVERTISE_FORM_URL } from "@/lib/granville-data";
 import { getLocalServiceArea, localServiceAreas } from "@/lib/local-service-areas";
+import { absoluteUrl, SITE_URL } from "@/lib/site-metadata";
 import styles from "../local-advertising.module.css";
 
 type PageProps = { params: Promise<{ city: string }> };
@@ -33,7 +34,7 @@ export default async function LocalAdvertisingCityPage({ params }: PageProps) {
   const { city } = await params;
   const area = getLocalServiceArea(city);
   if (!area) notFound();
-  const pageUrl = `https://granvilledigital-cyan.vercel.app/local-advertising/${area.slug}`;
+  const pageUrl = absoluteUrl(`/local-advertising/${area.slug}`);
   const nearbyAreas = localServiceAreas.filter((item) => item.slug !== area.slug);
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -41,7 +42,7 @@ export default async function LocalAdvertisingCityPage({ params }: PageProps) {
     name: `Local Digital Advertising in ${area.name}, North Carolina`,
     description: area.introduction,
     url: pageUrl,
-    provider: { "@type": "AdvertisingAgency", name: "Granville Digital Network", url: "https://granvilledigital-cyan.vercel.app" },
+    provider: { "@type": "AdvertisingAgency", "@id": `${SITE_URL}/#organization`, name: "Granville Digital Network", url: SITE_URL },
     areaServed: { "@type": "City", name: `${area.name}, North Carolina` },
     serviceType: "Local digital screen advertising",
     offers: { "@type": "Offer", price: "134", priceCurrency: "USD", description: "30-day campaign with one primary advertising location" },
@@ -55,8 +56,8 @@ export default async function LocalAdvertisingCityPage({ params }: PageProps) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://granvilledigital-cyan.vercel.app" },
-      { "@type": "ListItem", position: 2, name: "Local Advertising", item: "https://granvilledigital-cyan.vercel.app/local-advertising" },
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Local Advertising", item: absoluteUrl("/local-advertising") },
       { "@type": "ListItem", position: 3, name: `${area.name}, NC`, item: pageUrl },
     ],
   };

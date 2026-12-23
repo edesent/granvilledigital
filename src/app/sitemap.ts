@@ -1,32 +1,31 @@
 import type { MetadataRoute } from "next";
 import { localServiceAreas } from "@/lib/local-service-areas";
-
-const SITE_URL = "https://granvilledigital-cyan.vercel.app";
+import { absoluteUrl } from "@/lib/site-metadata";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 
   const staticPages: MetadataRoute.Sitemap = [
     {
-      url: SITE_URL,
+      url: absoluteUrl(),
       lastModified,
       changeFrequency: "weekly",
       priority: 1.0,
     },
     {
-      url: `${SITE_URL}/host-partner`,
+      url: absoluteUrl("/host-partner"),
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
-      url: `${SITE_URL}/website-design`,
+      url: absoluteUrl("/website-design"),
       lastModified,
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
-      url: `${SITE_URL}/local-advertising`,
+      url: absoluteUrl("/local-advertising"),
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
@@ -34,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const localPages: MetadataRoute.Sitemap = localServiceAreas.map((area) => ({
-    url: `${SITE_URL}/local-advertising/${area.slug}`,
+    url: absoluteUrl(`/local-advertising/${area.slug}`),
     lastModified,
     changeFrequency: "monthly",
     priority: 0.85,

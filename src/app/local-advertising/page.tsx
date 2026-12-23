@@ -4,6 +4,7 @@ import SiteNav from "@/components/SiteNav";
 import SiteFooter from "@/components/SiteFooter";
 import { ADVERTISE_FORM_URL } from "@/lib/granville-data";
 import { localServiceAreas } from "@/lib/local-service-areas";
+import { SITE_URL } from "@/lib/site-metadata";
 import styles from "./local-advertising.module.css";
 
 export const metadata: Metadata = {
@@ -22,7 +23,7 @@ export default function LocalAdvertisingPage() {
     "@context": "https://schema.org",
     "@type": "Service",
     name: "Local Digital Advertising in Granville County",
-    provider: { "@type": "AdvertisingAgency", name: "Granville Digital Network", url: "https://granvilledigital-cyan.vercel.app" },
+    provider: { "@type": "AdvertisingAgency", "@id": `${SITE_URL}/#organization`, name: "Granville Digital Network", url: SITE_URL },
     areaServed: localServiceAreas.map((area) => ({ "@type": "City", name: `${area.name}, North Carolina` })),
     serviceType: "Local digital screen advertising",
     offers: { "@type": "Offer", price: "134", priceCurrency: "USD", description: "30-day standard advertising campaign with one primary location" },
