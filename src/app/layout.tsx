@@ -84,7 +84,7 @@ export default function RootLayout({
       { "@type": "AdministrativeArea", name: "Granville County, North Carolina" },
       ...SERVICE_AREAS.map((name) => ({ "@type": "City", name: `${name}, North Carolina` })),
     ],
-    serviceType: ["Local digital advertising", "Digital signage advertising", "QR-enabled advertising campaigns"],
+    serviceType: ["Local digital advertising", "Digital signage advertising", "Local business and event promotion"],
   };
 
   return (
