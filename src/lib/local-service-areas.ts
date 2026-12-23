@@ -42,7 +42,7 @@ export const localServiceAreas: readonly LocalServiceArea[] = [
     introduction:
       "Creedmoor businesses compete for attention across dining, retail, home services, professional work, and everyday errands. Granville Digital Network places a concise local message inside customer-facing businesses, giving people a useful reason to discover what is nearby.",
     localValue:
-      "A Creedmoor campaign is designed around proximity and action. The screen earns the glance, the message explains the value, and a dedicated QR code gives the customer a direct path to learn more without searching later.",
+      "A Creedmoor campaign is designed around proximity and action. The screen earns the glance, the message explains the value, and your chosen contact details or message help customers learn more.",
     bestFor: ["Restaurants and takeout", "Home-service companies", "Retail businesses", "Real estate and professional services", "Fitness and wellness", "Local events and launches"],
     customerMoments: ["Dining and takeout visits", "Retail browsing", "Fitness and wellness appointments", "Service-lobby wait time"],
     goals: ["Generate quote requests", "Promote an opening or limited-time offer", "Increase visits to a local storefront", "Connect an offline ad to an online action"],
