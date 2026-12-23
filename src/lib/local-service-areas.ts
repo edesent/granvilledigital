@@ -62,7 +62,7 @@ export const localServiceAreas: readonly LocalServiceArea[] = [
     introduction:
       "Butner's local businesses serve people moving through workdays, appointments, meals, errands, and neighborhood routines. A Granville Digital Network campaign uses customer-facing screens to make a business visible during those natural pauses.",
     localValue:
-      "The goal is not to interrupt people with a complicated pitch. It is to present one clear reason to care, then make the next step easy with a QR code. Granville Digital Network manages the scheduling so the advertiser can stay focused on the business.",
+      "The goal is not to interrupt people with a complicated pitch. It is to present one clear reason to care, then make the next step easy with clear contact or event information. Granville Digital Network manages the scheduling so the advertiser can stay focused on the business.",
     bestFor: ["Food and beverage businesses", "Medical and professional offices", "Personal care and wellness", "Automotive and repair services", "Community programs", "Business-to-business services"],
     customerMoments: ["Before and after work", "Appointments and waiting rooms", "Lunch and dinner stops", "Routine service visits"],
     goals: ["Stay visible throughout the month", "Promote a service customers may need later", "Drive calls, scans, and form submissions", "Build recognition beyond social media"],
