@@ -31,7 +31,7 @@ export const localServiceAreas: readonly LocalServiceArea[] = [
     faqs: [
       { question: "How much does local digital advertising in Oxford cost?", answer: "The standard campaign is $134 per month and includes one primary advertising location, a 15-second digital advertisement, daily rotation during business hours, and managed scheduling. Additional locations are $50 each, subject to availability." },
       { question: "Can my Oxford campaign reach other Granville County communities?", answer: "Yes. You can begin with one primary location and add available network locations in communities such as Creedmoor, Butner, Stem, and Stovall." },
-      { question: "Do I need a QR code to advertise?", answer: "Your QR code can point to a website, menu, offer, booking page, event registration, contact form, or another useful destination you choose." },
+      { question: "Do I need a QR code to advertise?", answer: "No. Your ad can feature your business name, phone number, website, event details or services. QR codes are optional." },
     ],
   },
   {
