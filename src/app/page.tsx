@@ -74,7 +74,7 @@ export default function Home() {
                 <figcaption><span>Host venues</span><strong>Useful local discovery while customers wait</strong></figcaption>
               </figure>
               <figure className={styles.card}>
-                <Image src="/images/business-scenes/03-qr-engagement.png" alt="A customer scanning a QR code from a digital advertisement" fill sizes="(max-width: 680px) 100vw, 33vw" />
+                <Image src="/images/business-scenes/9371cfcf-04c1-4c06-82c3-d43f536cd96f.png" alt="A customer scanning a QR code from a digital advertisement" fill sizes="(max-width: 680px) 100vw, 33vw" />
                 <figcaption><span>Engagement</span><strong>One simple scan connects interest to action</strong></figcaption>
               </figure>
               <figure className={styles.card}>
