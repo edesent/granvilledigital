@@ -9,7 +9,7 @@ import styles from "./local-advertising.module.css";
 
 export const metadata: Metadata = {
   title: "Local Digital Advertising in Granville County, NC",
-  description: "Reach customers across Oxford, Creedmoor, Butner, Stem, and Stovall with QR-enabled local digital advertising from Granville Digital Network.",
+  description: "Reach customers across Oxford, Creedmoor, Butner, Stem, and Stovall with local digital screen advertising from Granville Digital Network.",
   alternates: { canonical: "/local-advertising" },
   openGraph: {
     title: "Local Digital Advertising in Granville County, NC",
