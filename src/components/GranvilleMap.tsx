@@ -32,14 +32,7 @@ export default function GranvilleMap() {
             <text x={town.name === "Creedmoor" ? -10 : 13} y={town.name === "Creedmoor" ? 27 : 4}>{town.name}</text>
           </g>
         ))}
-        <g className="qr-card" transform="translate(285 78)">
-          <rect width="125" height="88" rx="12" />
-          <g transform="translate(15 14)">
-            <path d="M0 0h19v19H0zm5 5v9h9V5zM0 37h19v19H0zm5 5v9h9v-9zM37 0h19v19H37zm5 5v9h9V5zM28 28h8v8h-8zm12 0h8v8h-8zm-12 12h8v8h-8zm16 4h12v12H44z" />
-          </g>
-          <text x="82" y="35">SCAN</text>
-          <text className="qr-small" x="82" y="52">to discover</text>
-        </g>
+
       </svg>
       <div className="map-stat map-stat-left"><strong>5</strong><span>Granville towns</span></div>
       <div className="map-stat map-stat-right"><strong>1</strong><span>local network</span></div>
