@@ -25,7 +25,7 @@ export default async function ApplyPage({ searchParams }: { searchParams: Promis
             <h1>One simple form.<br /><em>Built to grow.</em></h1>
             <p className="hero-lede">Whether you want to advertise, host a neighborhood screen, or start a website project, share the basics here. The form adapts to the service you choose.</p>
           </div>
-          <div className="apply-photo"><Image src="/images/business-scenes/03-qr-engagement.png" alt="A customer scanning a local business promotion on a digital display" width={1672} height={941} priority /></div>
+          <div className="apply-photo"><Image src="/images/business-scenes/9371cfcf-04c1-4c06-82c3-d43f536cd96f.png" alt="A customer scanning a local business promotion on a digital display" width={1672} height={941} priority /></div>
         </div>
       </section>
 
