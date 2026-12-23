@@ -106,7 +106,7 @@ export default function Home() {
             <div className="benefit-list">
               {[
                 ["01", "Closer to the customer", "Reach people while they are already spending time inside Granville County businesses."],
-                ["02", "Easy to act on", "Every ad can carry a QR code that turns a quick glance into a visit, inquiry, menu view, or signup."],
+                ["02", "Easy to act on", "Share contact details, event information or an optional QR code so customers can respond in the way that suits your business."],
                 ["03", "Built for local budgets", "Choose the level of reach that makes sense for a growing business, event, or seasonal offer."],
                 ["04", "More useful than impressions", "QR scan summaries give you a practical signal of audience interest."],
               ].map(([number, title, copy]) => <article key={number}><span>{number}</span><div><h3>{title}</h3><p>{copy}</p></div></article>)}
