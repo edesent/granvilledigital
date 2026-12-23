@@ -57,7 +57,7 @@ export default function Home() {
         <section className={`section ${styles.section}`} aria-labelledby="photo-story-title">
           <div className={`shell split-heading ${styles.heading}`}>
             <div><p className="eyebrow"><span /> The network in action</p><h2 id="photo-story-title">Local attention, turned into <em>local action.</em></h2></div>
-            <p>From the first campaign idea to the moment someone scans—and from host installation to a countywide network—this is how Granville Digital comes to life.</p>
+            <p>From campaign planning and customer discovery to host installation and a countywide network, this is how Granville Digital comes to life.</p>
           </div>
           <div className={`shell ${styles.gallery}`}>
             <figure className={`${styles.card} ${styles.feature}`}>
