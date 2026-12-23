@@ -61,7 +61,7 @@ export default function Home() {
           </div>
           <div className={`shell ${styles.gallery}`}>
             <figure className={`${styles.card} ${styles.feature}`}>
-              <Image src="/images/business-scenes/04-community-network.png" alt="Granville County business owners connected through a local digital advertising network" fill sizes="(max-width: 680px) 100vw, 58vw" />
+              <Image src="https://o3hectmev11nr3rl.public.blob.vercel-storage.com/church-uploads/nk0j0Eg-MKrdTiJWWHfqpuMbe951kR6q/52E7DB42-773D-485F-A6BE-AA3E4673C0BE-3mogaNgmEmgyYh1qdbPE2FIQieyHrD.png" alt="Granville County business owners connected through a local digital advertising network" fill sizes="(max-width: 680px) 100vw, 58vw" />
               <figcaption><span>The network</span><strong>A connected digital main street</strong></figcaption>
             </figure>
             <figure className={`${styles.card} ${styles.feature}`}>
