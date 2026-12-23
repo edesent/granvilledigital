@@ -70,7 +70,7 @@ export default function Home() {
             </figure>
             <div className={styles.row}>
               <figure className={styles.card}>
-                <Image src="/images/business-scenes/02-host-venue.png" alt="A digital advertising screen inside a welcoming local business" fill sizes="(max-width: 680px) 100vw, 33vw" />
+                <Image src="/images/business-scenes/4a4be9aa-21d5-4f28-bce8-741a0a22b594.png" alt="A digital advertising screen inside a welcoming local business" fill sizes="(max-width: 680px) 100vw, 33vw" />
                 <figcaption><span>Host venues</span><strong>Useful local discovery while customers wait</strong></figcaption>
               </figure>
               <figure className={styles.card}>
