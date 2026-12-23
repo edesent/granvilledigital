@@ -24,9 +24,11 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: SITE_NAME,
+    images: [{ url: "/images/branding/aeb334e8-99ab-440c-9b70-3e9984120fde.png", alt: "Granville Digital Network logo over a black and white Main Street scene" }],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["/images/branding/aeb334e8-99ab-440c-9b70-3e9984120fde.png"],
     title: `${SITE_NAME} — Local screens. Local discovery.`,
     description: SITE_DESCRIPTION,
   },
