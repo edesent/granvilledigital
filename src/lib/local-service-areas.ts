@@ -51,7 +51,7 @@ export const localServiceAreas: readonly LocalServiceArea[] = [
     faqs: [
       { question: "What is included in a Creedmoor advertising campaign?", answer: "The $134 monthly campaign includes 30 days of advertising, one primary location, a 15-second ad, daily rotation during business hours, and professionally managed scheduling with no long-term commitment." },
       { question: "Can I advertise at more than one location?", answer: "Yes. Additional available Granville Digital Network locations can be added for $50 per location during the campaign period." },
-      { question: "Do I need a website before I advertise?", answer: "No. Your QR code can use an existing online destination. If you need a stronger destination, a professionally managed website is available as an optional $49 monthly campaign add-on." },
+      { question: "Do I need a website before I advertise?", answer: "No. You can advertise using your phone number, business name, address or other relevant information. If you need a stronger destination, a professionally managed website is available as an optional $49 monthly campaign add-on." },
     ],
   },
   {
