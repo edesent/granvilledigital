@@ -43,7 +43,7 @@ export default function Home() {
           <div className="shell narrow centered">
             <p className="eyebrow"><span /> The digital main street</p>
             <h2>Local attention is already happening.<br /><em>We make it useful.</em></h2>
-            <p className="section-lede">Your next customer may be waiting for coffee, sitting in a lobby, or browsing a neighborhood shop. Granville Digital Network helps your business show up in that moment—with a clear message and a simple scan.</p>
+            <p className="section-lede">Your next customer may be waiting for coffee, sitting in a lobby, or browsing a neighborhood shop. Granville Digital Network helps your business show up in that moment—with a clear message that builds recognition and encourages customers to connect.</p>
           </div>
           <div className="shell story-strip" aria-label="How an ad travels through the network">
             <div className="story-card"><span className="story-number">01</span><div className="mini-screen"><div className="mini-ad">YOUR<br />BUSINESS</div><div className="mini-qr" /></div><h3>Your message</h3><p>A clean, QR-enabled ad built for quick discovery.</p></div>
