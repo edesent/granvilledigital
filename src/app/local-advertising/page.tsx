@@ -38,7 +38,7 @@ export default function LocalAdvertisingPage() {
             <div className={styles.heroCopy}>
               <p className="eyebrow eyebrow-light"><span /> Granville County advertising</p>
               <h1>Local screens for the communities your customers call <em>home.</em></h1>
-              <p>Build a 30-day campaign around Oxford, Creedmoor, Butner, Stem, Stovall, or a wider mix of Granville County locations. Every campaign pairs a clear 15-second message with a useful QR-enabled next step.</p>
+              <p>Build a 30-day campaign around Oxford, Creedmoor, Butner, Stem, Stovall, or a wider mix of Granville County locations. Every campaign features a clear 15-second message tailored to your goals, whether that means brand awareness, phone inquiries, event promotion or an optional QR code.</p>
               <div className={styles.heroActions}>
                 <a href={ADVERTISE_FORM_URL} className="button button-bright">Start an advertising inquiry <span>↗</span></a>
                 <Link href="/#packages" className="text-link text-link-light">View campaign pricing <span>↗</span></Link>
