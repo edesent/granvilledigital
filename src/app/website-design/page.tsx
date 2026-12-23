@@ -80,7 +80,7 @@ export default function WebsiteDesignPage() {
 
         <section className="section" id="included">
           <div className={`shell split-heading ${styles.sectionHeading}`}>
-            <div><p className="eyebrow"><span /> Your campaign's next step</p><h2>Give every scan somewhere useful to <em>land.</em></h2></div>
+            <div><p className="eyebrow"><span /> Your campaign's next step</p><h2>Give interested customers somewhere useful to <em>connect.</em></h2></div>
             <p>Website services support the advertising campaign—they do not replace it. The build is planned around the action you want local customers to take after seeing your ad.</p>
           </div>
           <div className={`shell ${styles.serviceGrid}`}>
