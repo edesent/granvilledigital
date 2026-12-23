@@ -21,7 +21,7 @@ export default function HostPartnerPage() {
       <section className="section section-dark host-process"><div className="shell split-heading"><div><p className="eyebrow eyebrow-light"><span /> Hosting, step by step</p><h2>From “I’m interested”<br />to <em>screen-ready.</em></h2></div><p>A straightforward path designed around your space and your customers.</p></div><div className="shell host-steps">{[
         ["01","Tell us about your venue","Share your business type, location, and the customer-facing space you have in mind."],
         ["02","Plan the right placement","Together, choose a visible spot that fits naturally without disrupting your day-to-day."],
-        ["03","Welcome the network","Once the display is installed, your guests can discover and scan local messages."],
+        ["03","Welcome the network","Once the display is installed, your guests can discover local businesses, services and events."],
       ].map(([n,t,c])=><article key={n}><span className="host-step-number">{n}</span><div><h3>{t}</h3><p>{c}</p></div></article>)}</div></section>
 
       <section className="host-fit section"><div className="shell host-fit-layout"><div><p className="eyebrow"><span /> A natural fit</p><h2>Spaces where people <em>pause.</em></h2><p>Host screens are designed for customer-facing environments where visitors have a few minutes to notice something new.</p></div><div className="fit-cloud"><span>Cafes</span><span>Barbershops</span><span>Salons</span><span>Waiting rooms</span><span>Fitness centers</span><span>Restaurants</span><span>Auto-service lobbies</span><span>Independent retail</span></div></div></section>
