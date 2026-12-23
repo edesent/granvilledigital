@@ -46,7 +46,7 @@ export default function Home() {
             <p className="section-lede">Your next customer may be waiting for coffee, sitting in a lobby, or browsing a neighborhood shop. Granville Digital Network helps your business show up in that moment—with a clear message that builds recognition and encourages customers to connect.</p>
           </div>
           <div className="shell story-strip" aria-label="How an ad travels through the network">
-            <div className="story-card"><span className="story-number">01</span><div className="mini-screen"><div className="mini-ad">YOUR<br />BUSINESS</div><div className="mini-qr" /></div><h3>Your message</h3><p>A clear digital ad featuring your brand, services, events or promotions.</p></div>
+            <div className="story-card"><span className="story-number">01</span><div className="mini-screen"><div className="mini-ad">YOUR<br />BUSINESS</div></div><h3>Your message</h3><p>A clear digital ad featuring your brand, services, events or promotions.</p></div>
             <div className="story-connector"><span>travels to</span></div>
             <div className="story-card"><span className="story-number">02</span><div className="venue-illustration"><span className="awning" /><span className="door" /><span className="window" /></div><h3>A neighborhood screen</h3><p>Placed inside an everyday Granville County venue.</p></div>
             <div className="story-connector"><span>connects with</span></div>
