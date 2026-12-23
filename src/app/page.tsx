@@ -50,7 +50,7 @@ export default function Home() {
             <div className="story-connector"><span>travels to</span></div>
             <div className="story-card"><span className="story-number">02</span><div className="venue-illustration"><span className="awning" /><span className="door" /><span className="window" /></div><h3>A neighborhood screen</h3><p>Placed inside an everyday Granville County venue.</p></div>
             <div className="story-connector"><span>connects with</span></div>
-            <div className="story-card"><span className="story-number">03</span><div className="phone-illustration"><span className="phone-scan" /><span className="scan-line" /></div><h3>A local customer</h3><p>They scan, learn more, and take the next step.</p></div>
+            <div className="story-card"><span className="story-number">03</span><div className="phone-illustration"><span className="phone-scan" /><span className="scan-line" /></div><h3>A local customer</h3><p>They discover your business, remember your message or contact you directly.</p></div>
           </div>
         </section>
 
